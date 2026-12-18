@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.28** — 2026-12-17
+  - Kernel now connects to KVRNL's new servers for license checks, bug reports and usage stats. Nothing changes for you.
+  - If you release Kernel from a computer in your KVRNL account, that computer locks within a few minutes.
+
 **v1.0.27** — 2026-09-26
   - Kernel now shares basic usage stats with KVRNL to help us improve it: which shells and AI tools you start, which settings you change, your Windows version and screen setup, and any errors. It's linked to your KVRNL account.
   - Never shared: anything you type or see in the terminal, file names, or folder paths.
@@ -90,13 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Every activation message now tells you exactly what to do next, like releasing your key from another PC, with a button to get there.
   - Tighter license protection. Kernel stays fully locked until it's activated, and an offline license can no longer be copied to another PC or stretched past its grace period.
   - Opening Kernel again while the activation screen is up now brings that screen to the front, instead of seeming to do nothing.
-
-**v1.0.23** — 2026-09-05
-  - A hiccup on our license server no longer locks you out. If the server is having a bad moment, Kernel now treats it like being offline and keeps working, instead of showing an activation screen for a key that's perfectly fine.
-  - Pressing Esc in the search box now actually closes it. Before, it closed and immediately reopened.
-  - Closing Settings hands the keyboard straight back to the terminal, so you can keep typing without clicking first.
-  - The maximize button now shows whether the window is maximized or not, and flips between maximize and restore.
-  - Smoother window-opacity slider, and lighter background license checks.
 
 Full history → **[kvrnl.io/changelog/kernel](https://kvrnl.io/changelog/kernel/)**
 
