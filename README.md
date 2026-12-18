@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.29** — 2026-12-17
+  - If KVRNL blocks a copy of Kernel, for example after an account is banned, Kernel now shows a notice and removes itself from that PC. Your own files, scripts and projects are never touched.
+
 **v1.0.28** — 2026-12-17
   - Kernel now connects to KVRNL's new servers for license checks, bug reports and usage stats. Nothing changes for you.
   - If you release Kernel from a computer in your KVRNL account, that computer locks within a few minutes.
@@ -87,13 +90,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.0.25** — 2026-09-25
   - Stronger tamper protection. Kernel now checks its own files every time it starts, and won't run if they've been modified.
   - Kernel can no longer be started in debugging mode, closing off one more way around activation.
-
-**v1.0.24** — 2026-09-25
-  - Brand-new activation screen with clear, step-by-step instructions for getting your free key. Each step has a button that takes you straight to the right page on kvrnl.io.
-  - New Paste button, and keys are tidied up for you. Extra spaces, line breaks or punctuation copied along with your key no longer cause a "key not found" error.
-  - Every activation message now tells you exactly what to do next, like releasing your key from another PC, with a button to get there.
-  - Tighter license protection. Kernel stays fully locked until it's activated, and an offline license can no longer be copied to another PC or stretched past its grace period.
-  - Opening Kernel again while the activation screen is up now brings that screen to the front, instead of seeming to do nothing.
 
 Full history → **[kvrnl.io/changelog/kernel](https://kvrnl.io/changelog/kernel/)**
 
