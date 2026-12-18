@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.30** — 2026-12-18
+  - Removed a tip from Getting Started that said Shift+Enter adds a new line in AI tools. That doesn't work yet, so the tip is gone until it does.
+
 **v1.0.29** — 2026-12-17
   - If KVRNL blocks a copy of Kernel, for example after an account is banned, Kernel now shows a notice and removes itself from that PC. Your own files, scripts and projects are never touched.
 
@@ -86,10 +89,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.0.26** — 2026-09-25
   - Kernel's routine license check now also says which version you're running and whether Kernel just started. That helps us see that updates are reaching everyone and spot misuse of license keys.
   - Nothing you type or run in Kernel is ever sent. Only the license check itself.
-
-**v1.0.25** — 2026-09-25
-  - Stronger tamper protection. Kernel now checks its own files every time it starts, and won't run if they've been modified.
-  - Kernel can no longer be started in debugging mode, closing off one more way around activation.
 
 Full history → **[kvrnl.io/changelog/kernel](https://kvrnl.io/changelog/kernel/)**
 
