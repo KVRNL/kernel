@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.31** — 2026-12-18
+  - Kernel has a fresh look that matches the other KVRNL apps. Settings now open in their own window with a list down the left. Your theme still colours the terminal, and all your settings are kept.
+
 **v1.0.30** — 2026-12-18
   - Removed a tip from Getting Started that said Shift+Enter adds a new line in AI tools. That doesn't work yet, so the tip is gone until it does.
 
@@ -85,10 +88,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Kernel now shares basic usage stats with KVRNL to help us improve it: which shells and AI tools you start, which settings you change, your Windows version and screen setup, and any errors. It's linked to your KVRNL account.
   - Never shared: anything you type or see in the terminal, file names, or folder paths.
   - You can turn it off anytime in Settings, under App: "Share usage stats with KVRNL". Turning it off stops it right away.
-
-**v1.0.26** — 2026-09-25
-  - Kernel's routine license check now also says which version you're running and whether Kernel just started. That helps us see that updates are reaching everyone and spot misuse of license keys.
-  - Nothing you type or run in Kernel is ever sent. Only the license check itself.
 
 Full history → **[kvrnl.io/changelog/kernel](https://kvrnl.io/changelog/kernel/)**
 
